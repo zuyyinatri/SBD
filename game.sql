@@ -30,5 +30,4 @@ where g_id = 'G0003';
 delete from game
 where g_id = 'G0006';
 
-
 select * from game;
